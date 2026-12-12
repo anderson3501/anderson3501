@@ -62,7 +62,8 @@ const anderson = {
 <h3 align="center"> Bases de Datos</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black"/>
 </p>
 
 <h3 align="center"> DevOps y Herramientas</h3>
@@ -132,6 +133,9 @@ const anderson = {
 
 <a href="https://github.com/anderson3501">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="www.linkedin.com/in/anderson-carvajal-9222a0227" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
