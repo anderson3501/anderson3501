@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050816,50:101B3D,100:512DA8&text=ANDERSON%20CARVAJAL&fontColor=39FF14&fontSize=40&fontAlignY=38&desc=INGENIERIA%20DE%20SISTEMAS%20Y%20COMPUTACION%207C%20DESARROLLADOR%20DE%20SOFTWARE&descAlignY=60&descSize=13&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050816,50:101B3D,100:512DA8&text=ANDERSON%20CARVAJAL&fontColor=39FF14&fontSize=40&fontAlignY=38&desc=INGENIERIA%20DE%20SISTEMAS%20Y%20COMPUTACION%20%7C%20DESARROLLADOR%20DE%20SOFTWARE&descAlignY=60&descSize=13&animation=fadeIn" width="100%"/>
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=008F11&center=true&vCenter=true&width=650&lines=Bienvenido+a+mi+perfil+de+GitHub!;Desarrollo+Backend+%7C+Frontend+%7C+DevOps;Construyendo+ideas+en+proyectos+reales;Aprendiendo+%2C+programando+e+innovando" />
