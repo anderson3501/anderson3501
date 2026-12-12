@@ -1,4 +1,3 @@
-&#x20;\<!-- CYBER FUTURISTIC GITHUB PROFILE -->
 
 \<div align="center">
 
@@ -66,11 +65,7 @@ const anderson = {
 
 \<h3 align="center">🐳 DevOps & Tools\</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
 
 ---
 
@@ -78,9 +73,7 @@ const anderson = {
 
 \<div align="center">
 
-\<a href="[https://github.com/anderson3501?tab=repositories](https://github.com/anderson3501?tab=repositories)">
-&#x20; \<img src="[https://img.shields.io/badge/Explore_My_Repositories-00E5FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/Explore_My_Repositories-00E5FF?style=for-the-badge\&logo=github\&logoColor=black)"/>
-\</a>
+\<a href="[https://github.com/anderson3501?tab=repositories](https://github.com/anderson3501?tab=repositories)">   \<img src="[https://img.shields.io/badge/Explore_My_Repositories-00E5FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/Explore_My_Repositories-00E5FF?style=for-the-badge\&logo=github\&logoColor=black)"/> \</a>
 
 \</div>
 
