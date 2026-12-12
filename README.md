@@ -95,7 +95,7 @@ const anderson = {
 
 ---
 
-<h2 align="center">📊 Estadísticas de GitHub</h2>
+<h2 align="center">Estadísticas de GitHub</h2>
 
 <div align="center">
 
