@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050816,50:101B3D,100:512DA8&text=ANDERSON%20CARVAJAL&fontColor=00E5FF&fontSize=40&fontAlignY=38&desc=INGENIERIA%20DE%20SISTEMAS%20%7C%20DESARROLLADOR%20DE%20SOFTWARE&descAlignY=60&descSize=13&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050816,50:101B3D,100:512DA8&text=ANDERSON%20CARVAJAL&fontColor=00FF41&fontSize=40&fontAlignY=38&desc=INGENIERIA%20DE%20SISTEMAS%20%7C%20DESARROLLADOR%20DE%20SOFTWARE&descAlignY=60&descSize=13&animation=fadeIn" width="100%"/>
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Bienvenido+a+mi+perfil+de+GitHub!;Desarrollo+Backend+%7C+Frontend+%7C+DevOps;Construyendo+ideas+en+proyectos+reales;Aprendiendo+%2C+programando+e+innovando" />
@@ -15,11 +15,11 @@
 
 <div align="center">
 
-🇨🇴 **Colombia | Estudiante de Ingeniería de Sistemas**
+🇨🇴 **Colombia | Estudiante de Ingeniería de Sistemas y Computación**
 
 </div>
 
-Soy estudiante de Ingeniería de Sistemas, apasionado por el desarrollo de software, la arquitectura backend, las bases de datos y los sistemas distribuidos.
+Soy estudiante de Ingeniería de Sistemas y Computación, apasionado por el desarrollo de software, la arquitectura backend, las bases de datos y los sistemas distribuidos.
 
 Me gusta desarrollar aplicaciones, explorar nuevas tecnologías y transformar ideas en soluciones prácticas. Siempre estoy buscando aprender, mejorar mis habilidades y enfrentar nuevos retos tecnológicos.
 
